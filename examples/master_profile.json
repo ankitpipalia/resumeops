@@ -1,0 +1,16 @@
+{
+  "target_summary": "Senior DevOps engineer with AWS, Azure, Kubernetes, Terraform, CI/CD, and observability experience.",
+  "skills": [
+    "AWS", "Azure", "Kubernetes", "Terraform", "Terragrunt", "Jenkins", "GitHub Actions", "ArgoCD", "Prometheus", "Grafana", "Datadog", "Python", "Bash", "Amazon Bedrock", "RAG"
+  ],
+  "experience": [
+    {
+      "company": "Armakuni",
+      "highlights": "EKS optimization, AWS Control Tower, AKS security, RDS migration, Bedrock RAG"
+    },
+    {
+      "company": "Simform",
+      "highlights": "AKS migration, KEDA autoscaling, EKS provisioning, Azure Data Factory"
+    }
+  ]
+}

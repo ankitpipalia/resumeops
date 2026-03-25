@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "resumeops"
+version = "0.1.0"
+description = "Deterministic CLI for resume tailoring against engineering job descriptions"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Ankit Pipalia"}]
+
+[project.scripts]
+resumeops = "resumeops.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

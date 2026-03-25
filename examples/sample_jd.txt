@@ -1,0 +1,1 @@
+We are hiring a Senior DevOps Engineer with strong experience in AWS, Kubernetes, Terraform, CI/CD, monitoring, and security. The role requires Python scripting, cloud governance, and production incident ownership.
